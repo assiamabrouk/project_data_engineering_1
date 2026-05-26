@@ -1,0 +1,9 @@
+code_ville,nom_ville_standard,province,region_admin,zone_geo,population,code_postal
+TAN,Tanger,Tanger-Tetouan-Hoceima,Tanger,Nord,500000,10000
+CAS,Casablanca,Casablanca-Settat,Casablanca,Centre,579184,11000
+MAR,Marrakech,Marrakech-Safi,Marrakech,Centre,635740,12000
+FÈS,Fès,Fès-Meknès,Fès,Centre,757837,13000
+AGA,Agadir,Souss-Massa,Souss,Sud,872033,14000
+RAB,Rabat,Rabat-Salé-Kénitra,Rabat,Centre,980546,15000
+ESS,Essaouira,Marrakech-Safi,Marrakech,Centre,1067125,16000
+MEK,Meknes,Fès-Meknès,Fès,Centre,1143993,17000
